@@ -6,7 +6,7 @@ I'm a Computer Science & AI graduate (Benha University) who builds data products
 
 ## What I work on
 
-- **Deep learning for medical imaging:** a CNN that classifies diabetic retinopathy into 5 stages with 95% accuracy (3,900 images, graduation project)
+- **Deep learning for medical imaging:** a custom CNN that grades diabetic retinopathy into 5 stages from retinal images (3,662 labelled images, 73.4% accuracy on a held-out test set, graduation project)
 - **Business intelligence:** star and snowflake schema design that cut query time by 20%, and Tableau dashboards that improved back-office efficiency by 15% (Vodafone case study)
 - **Data analysis and engineering:** training through DEPI and ITI
 
@@ -20,7 +20,7 @@ I'm a Computer Science & AI graduate (Benha University) who builds data products
 
 ## Featured projects
 
-- **Diabetic Retinopathy Detection (CNN):** coming soon
+- **[Diabetic Retinopathy Classification (CNN)](https://github.com/mohamedelgendy10/diabetic-retinopathy-cnn):** 5-class severity grading with TensorFlow/Keras
 - **[DEPI Graduation Project](https://github.com/mohamedelgendy10/DEPI-Graduation-Project)**
 
 ## Let's connect
